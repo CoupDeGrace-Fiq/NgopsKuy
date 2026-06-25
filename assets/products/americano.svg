@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Americano">
+      <defs>
+        <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fff8ec"/><stop offset="1" stop-color="#b97d4d" stop-opacity=".55"/></linearGradient>
+        <linearGradient id="glass" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".90"/><stop offset="1" stop-color="#fff2d5" stop-opacity=".55"/></linearGradient>
+      </defs>
+      <rect width="256" height="256" rx="42" fill="url(#bg)"/>
+      <circle cx="46" cy="52" r="28" fill="#b97d4d" opacity=".35"/>
+      <circle cx="208" cy="54" r="34" fill="#3c2418" opacity=".12"/>
+      <circle cx="216" cy="196" r="46" fill="#3c2418" opacity=".10"/>
+      
+        <ellipse cx="128" cy="170" rx="67" ry="22" fill="rgba(60,35,20,.16)"/>
+        <path d="M76 70 h104 l-12 128 a25 25 0 0 1-25 22h-30a25 25 0 0 1-25-22z" fill="url(#glass)" stroke="rgba(65,35,20,.18)" stroke-width="3"/>
+        <rect x="83" y="73" width="90" height="19" rx="9" fill="#2e1a12"/>
+        <rect x="84" y="90" width="88" height="88" rx="16" fill="#3c2418" opacity=".95"/><rect x="84" y="132" width="88" height="46" rx="15" fill="#b97d4d" opacity=".82"/>
+        <ellipse cx="128" cy="84" rx="48" ry="15" fill="#ead9bf" opacity=".65"/>
+        <rect x="100" y="116" width="56" height="38" rx="12" fill="#fff" opacity=".78"/>
+        <text x="128" y="140" text-anchor="middle" font-size="16" font-family="Arial" font-weight="900" fill="#4a291a">NK</text>
+        <circle cx="102" cy="103" r="4" fill="#fff" opacity=".6"/><circle cx="156" cy="118" r="5" fill="#fff" opacity=".34"/>
+        
+    </svg>

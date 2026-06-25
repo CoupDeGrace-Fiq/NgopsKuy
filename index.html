@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="NgopsKuy - katalog menu kopi, non-coffee, seliter, roti, dan snack yang siap di-hosting." />
+  <meta name="theme-color" content="#4b2e1f" />
+  <title>NgopsKuy - Kopi Kenangan Style Menu</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-decor decor-one" aria-hidden="true"></div>
+  <div class="page-decor decor-two" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar" aria-label="Navigasi utama">
+      <a class="brand" href="#top" aria-label="NgopsKuy Home">
+        <img src="assets/logo.svg" alt="Logo NgopsKuy" class="brand-logo" />
+        <span>
+          <strong>NgopsKuy</strong>
+          <small>kopi favorit siap order</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links">
+        <a href="#menu">Menu</a>
+        <a href="#promo">Promo</a>
+        <a href="#cara-order">Cara Order</a>
+        <a href="#lokasi">Lokasi</a>
+        <a class="nav-cta" href="#checkout">Checkout</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">NgopsKuy menu • easy order • WhatsApp checkout</p>
+        <h1>Menu kopi favorit, non-coffee, seliter, dan roti dalam satu katalog NgopsKuy.</h1>
+        <p class="hero-desc">
+          Produk dibuat mendekati katalog kopi populer, sementara background, font, warna, dan hiasan dibuat baru untuk brand <strong>NgopsKuy</strong>.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">Lihat Menu</a>
+          <a class="btn btn-ghost" href="#checkout">Cek Keranjang</a>
+        </div>
+        <div class="status-card" id="storeStatus" role="status"></div>
+      </div>
+
+      <div class="hero-visual" aria-label="Ilustrasi kopi NgopsKuy">
+        <div class="coffee-card main-cup">
+          <span class="steam steam-a"></span>
+          <span class="steam steam-b"></span>
+          <img class="hero-product-img" src="assets/products/kopi-kenangan-mantan.svg" alt="Kopi Kenangan Mantan style product">
+          <p>Kopi Kenangan Mantan</p>
+          <strong>Favorite Menu</strong>
+        </div>
+        <div class="floating-note note-one">+ creamy</div>
+        <div class="floating-note note-two">+ fresh</div>
+        <div class="floating-note note-three">+ kuy!</div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="info-strip" aria-label="Benefit NgopsKuy">
+      <article>
+        <strong>Order cepat</strong>
+        <span>Checkout langsung ke WhatsApp.</span>
+      </article>
+      <article>
+        <strong>Menu lengkap</strong>
+        <span>Kopi, non-kopi, snack, dan paket.</span>
+      </article>
+      <article>
+        <strong>Siap hosting</strong>
+        <span>Bisa upload ke Vercel, Netlify, atau hosting biasa.</span>
+      </article>
+    </section>
+
+    <section class="section promo-section" id="promo">
+      <div class="section-heading">
+        <p class="eyebrow">Promo hari ini</p>
+        <h2>Menu favorit buat teman ngantor.</h2>
+      </div>
+      <div class="promo-grid">
+        <article class="promo-card promo-big">
+          <span class="promo-badge">Rekomendasi</span>
+          <h3>Kopi + Roti Favorit</h3>
+          <p>Pilih minuman favorit dan pasangkan dengan roti untuk nemenin kerja atau meeting.</p>
+          <a href="#menu">Pilih menu →</a>
+        </article>
+        <article class="promo-card">
+          <h3>Seliter untuk Sharing</h3>
+          <p>Cocok untuk order tim kecil di kantor atau acara santai.</p>
+        </article>
+        <article class="promo-card">
+          <h3>Fresh Daily</h3>
+          <p>Katalog produk rapi dan mudah diupdate lewat file script.js.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading menu-heading">
+        <div>
+          <p class="eyebrow">Katalog menu</p>
+          <h2>Pilih produk favorit kamu.</h2>
+        </div>
+        <div class="search-wrap">
+          <label for="searchInput" class="sr-only">Cari menu</label>
+          <input id="searchInput" type="search" placeholder="Cari mantan, latte, seliter, roti..." autocomplete="off" />
+        </div>
+      </div>
+
+      <div class="category-tabs" id="categoryTabs" aria-label="Filter kategori menu"></div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>Menu tidak ditemukan. Coba kata kunci lain ya.</p>
+    </section>
+
+    <section class="section order-guide" id="cara-order">
+      <div class="section-heading">
+        <p class="eyebrow">Cara order</p>
+        <h2>Simple, tinggal 3 langkah.</h2>
+      </div>
+      <div class="steps">
+        <article>
+          <span>01</span>
+          <h3>Pilih menu</h3>
+          <p>Klik tombol tambah pada produk yang kamu inginkan.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Isi data</h3>
+          <p>Lengkapi nama, metode order, alamat atau catatan.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Kirim WhatsApp</h3>
+          <p>Pesanan otomatis tersusun dan siap dikirim ke admin.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section checkout-section" id="checkout">
+      <div class="checkout-card">
+        <div class="checkout-left">
+          <p class="eyebrow">Keranjang</p>
+          <h2>Review pesanan kamu.</h2>
+          <div class="cart-list" id="cartList"></div>
+          <div class="cart-summary">
+            <span>Total</span>
+            <strong id="cartTotal">Rp0</strong>
+          </div>
+        </div>
+
+        <form class="checkout-form" id="checkoutForm">
+          <div class="form-row">
+            <label for="customerName">Nama</label>
+            <input id="customerName" name="customerName" type="text" placeholder="Nama kamu" required />
+          </div>
+          <div class="form-row">
+            <label for="orderMethod">Metode order</label>
+            <select id="orderMethod" name="orderMethod" required>
+              <option value="Pick up">Pick up</option>
+              <option value="Delivery">Delivery</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="customerAddress">Alamat / lokasi</label>
+            <textarea id="customerAddress" name="customerAddress" rows="3" placeholder="Tulis alamat, lantai, atau titik pickup"></textarea>
+          </div>
+          <div class="form-row">
+            <label for="customerNote">Catatan</label>
+            <textarea id="customerNote" name="customerNote" rows="3" placeholder="Contoh: less sugar, no ice, jam pickup, dll"></textarea>
+          </div>
+          <button class="btn btn-primary checkout-btn" type="submit">Kirim Order ke WhatsApp</button>
+          <button class="btn btn-light" id="clearCartBtn" type="button">Kosongkan Keranjang</button>
+          <p class="form-note">Nomor WhatsApp admin bisa diganti di file <code>script.js</code>.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section location-section" id="lokasi">
+      <div class="location-card">
+        <div>
+          <p class="eyebrow">Lokasi & jam</p>
+          <h2>NgopsKuy Corner</h2>
+          <p>Alamat dan jam operasional bisa kamu ganti sesuai kebutuhan. Buka Senin–Sabtu pukul 09.00–20.00.</p>
+        </div>
+        <a class="btn btn-ghost" href="https://maps.google.com" target="_blank" rel="noreferrer">Buka Maps</a>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-dock" aria-live="polite">
+    <a href="#checkout" class="cart-dock-btn">
+      <span>🛒</span>
+      <strong id="dockQty">0 item</strong>
+      <small id="dockTotal">Rp0</small>
+    </a>
+  </aside>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top">
+      <img src="assets/logo.svg" alt="Logo NgopsKuy" class="brand-logo" />
+      <span>
+        <strong>NgopsKuy</strong>
+        <small>kopi favorit siap order</small>
+      </span>
+    </a>
+    <p>© <span id="year"></span> NgopsKuy. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
